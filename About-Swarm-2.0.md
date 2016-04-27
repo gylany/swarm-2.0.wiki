@@ -1,0 +1,1 @@
+The Swarm 2.0 project was started in 2014 by Rob Sutherland, a founding member of the Pirate Party of Canada. 
