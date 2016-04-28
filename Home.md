@@ -1,6 +1,6 @@
                                   Welcome to the swarm-2.0 wiki!
 
-[About](https://github.com/gylany/swarm-2.0/wiki/About-Swarm-2.0) | [Swarm Steps](https://github.com/gylany/swarm-2.0/wiki/Swarm-Steps%E2%80%8A%E2%80%94%E2%80%8AThe-Cheatsheet-For-Social-Change)
+[About](https://github.com/gylany/swarm-2.0/wiki/About-Swarm-2.0) | [Project Plan](https://github.com/gylany/swarm-2.0/wiki/Project-Plan) | [Swarm Steps](https://github.com/gylany/swarm-2.0/wiki/Swarm-Steps%E2%80%8A%E2%80%94%E2%80%8AThe-Cheatsheet-For-Social-Change)
 
 The Swarm 2.0 project works to educate people about the use of swarms to achieve worthwhile social goals. We produce materials such as books, visual novels and multimedia to this end. 
 
