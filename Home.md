@@ -1,4 +1,4 @@
-                                  **Welcome to the swarm-2.0 wiki!**
+                                  Welcome to the swarm-2.0 wiki!
 
 [About](https://github.com/gylany/swarm-2.0/wiki/About-Swarm-2.0) | [Swarm Steps](https://github.com/gylany/swarm-2.0/wiki/Swarm-Steps%E2%80%8A%E2%80%94%E2%80%8AThe-Cheatsheet-For-Social-Change)
 
