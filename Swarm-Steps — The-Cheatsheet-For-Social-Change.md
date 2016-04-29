@@ -1,6 +1,6 @@
 Swarm Steps — The Cheatsheet For Social Change This was derived from ‘Swarmwise’ by Rick Falkvinge and edited and formatted by Rob Sutherland
 
-What is a Swarm? A swarm is a decentralized, collaborative social group. It looks like a traditional hierarchical organization from the outside and it’s built by a small core of people that make up a scaffolding of go-to people, enabling numbers of volunteers to cooperate on a common goal on a scale not possible before the net. A swarm will form if you present a compelling enough idea.
+What is a Swarm? A swarm is a decentralized, collaborative social group. It looks like a traditional hierarchical organization from the outside and it’s built by a small core of people that make up a scaffolding of go-to people, enabling numbers of volunteers to cooperate on a common mission on a scale not possible before the net. A swarm will form if you present a compelling enough idea.
 
 The idea needs to be tangible, credible, inclusive, and epic.
 
